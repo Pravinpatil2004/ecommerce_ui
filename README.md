@@ -1,16 +1,14 @@
-# ecommerce_ui
+# E-Commerce UI (Flutter)
 
-A new Flutter project.
+Simple E-Commerce UI demo built with Flutter.
+Features:
+- Home screen with banners, categories and product grid
+- Product detail screen with Add to Cart
+- Cart screen (Provider state management)
+- Responsive product cards with rounded images
 
-## Getting Started
+Run:
+1. flutter pub get
+2. flutter run
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This project is a UI demo for portfolio / resume use.
